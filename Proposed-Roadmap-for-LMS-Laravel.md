@@ -50,3 +50,14 @@
     * View Discussion Prompts, Discussion Responses, and Respond to a Discussion
     * Manage and Receive Per-Discussion Notifications
     * (Non-real time) Messaging: Send Emails to Specific People (Students, Teachers)
+
+
+## Post-MVP Launch #3:
+### 1. Teacher Experience: 
+    * Course Management
+        - N/A
+    * Student Management
+        - (Real time) Messaging: Chat between Students / Teachers
+
+### 2. Student Experience:
+    * (Real time) Messaging: Chat between Students / Teachers
